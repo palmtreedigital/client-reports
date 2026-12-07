@@ -6,3 +6,7 @@ public-encrypted/
 # Personal Claude Code settings - never pushed
 .claude/settings.local.json
 .DS_Store
+
+# Local Claude Code routing - never pushed (repo is public)
+CLAUDE.md
+__pycache__/
